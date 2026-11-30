@@ -3442,7 +3442,47 @@ button.chip::after{content:"";position:absolute;left:0;right:0;top:-8px;bottom:-
 .kb-inside{padding-top:2px;padding-bottom:7px}
 .kb-library summary:focus-visible,.kb-library a:focus-visible,.kb-library audio:focus-visible{outline:2px solid var(--accent-ink);outline-offset:-2px;border-radius:6px}
 @media(min-width:650px){.kb-episode>summary{grid-template-columns:62px minmax(0,1fr) 26px}.kb-collection{gap:10px}.kb-scene p{max-width:none}}
-.kh-intro{display:flex;align-items:center;gap:16px;padding:18px 16px;border-radius:20px;background:linear-gradient(120deg,#174a91,#2169a1);color:#fff}.kh-intro h2{font-size:1.45rem;line-height:1.22}.kh-intro p{margin:4px 0 0}.kh-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.kh-tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:4px;min-width:0;text-align:left;padding:14px 12px;border:1px solid #0001;border-radius:16px;font:inherit;color:#19334d}.kh-tile strong{font-size:1rem;line-height:1.25;overflow-wrap:anywhere}.kh-tile small{font-size:.82rem;line-height:1.35;color:#374e63}.kh-icon{display:grid;place-items:center;min-width:38px;height:38px;border-radius:12px;background:#ffffffa8;color:#28546b;margin:0 0 4px;font:600 26px/1 Georgia,serif}.kh-icon b[lang=ar]{font-family:var(--f-ar),serif}.kh-blue{background:#dceefa}.kh-mint{background:#deeee7}.kh-leaf{background:#e6efce}.kh-night{background:#e5e7fa}.kh-lav{background:#eee6f2}.kh-sand{background:#fcf0da}.kh .kr-note>.kh-grid{margin-top:12px}.kh-back{align-self:flex-start;width:fit-content}.kh-garden{display:block;width:100%;max-height:165px;margin:12px auto;border-radius:14px}.kh-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;gap:3px}.kh-week>span{border-radius:8px;padding:4px 0;background:var(--surface-2,#f0f4f6)}.kh-week .marked{color:#214c36;background:#dbeecb}.kh-week small{font-size:11px}.kh-week b{font-size:20px}.kh-picks,.kh-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.kh-picks button,.kh-actions button,.kr-panel>button.kr-link{padding:8px 12px;min-height:44px}.kh-picks button{border:1px solid var(--line,#aebdc9);border-radius:12px;font:inherit;background:var(--surface,#fff);color:var(--ink)}.kh-picks button[aria-pressed=true]{background:#d9eddb;color:#1e4e32;border:2px solid #457651}.kr-panel,.kr-note,.kr-link,.kr-row{background:var(--surface,#fff)}
+/* Главная детского раздела. */
+.kh-home{display:grid;gap:22px;min-width:0;padding-bottom:4px}
+.kh-home h2,.kh-home h3,.kh-home p{margin:0}
+.kh-welcome{display:flex;align-items:center;min-height:clamp(145px,42vw,235px);padding:20px clamp(16px,4vw,30px);border-radius:22px;background:#fae3a9 url("podcast/kids/kids-sunrise.webp") center 55%/cover no-repeat;box-shadow:inset 0 0 0 1px rgba(120,86,37,.13);isolation:isolate;position:relative;overflow:hidden}
+.kh-welcome:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(255,237,188,.95) 12%,rgba(255,235,177,.89) 42%,transparent 68%)}
+.kh-welcome h2{font:650 clamp(1.85rem,7.6vw,3.45rem)/1.04 Georgia,"Times New Roman",serif;letter-spacing:-.035em;color:#183e36}
+.kh-group{display:grid;gap:9px;min-width:0}
+.kh-group h3{margin:0 2px 1px;font:600 clamp(1.35rem,4.7vw,1.75rem)/1.16 Georgia,"Times New Roman",serif;color:var(--ink)}
+.kh-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kh-choice,.kh-listen{font:inherit;text-align:left;cursor:pointer;min-width:0;appearance:none;box-sizing:border-box}
+.kh-choice{display:flex;align-items:center;gap:12px;padding:10px;border-radius:17px;color:var(--ink);background:var(--surface);border:1px solid var(--line);width:100%}
+.kh-copy{display:flex;flex-direction:column;gap:4px;min-width:0}
+.kh-copy strong{font:650 1.01rem/1.18 var(--f-display);overflow-wrap:break-word}
+.kh-copy small,.kh-listen small{font:500 .79rem/1.36 var(--f-body);color:var(--ink-2)}
+.kh-art{display:block;flex:none;width:48px;height:48px;border-radius:11px;background:#dddbb2 url("podcast/kids/kids-activities.webp") 0 0/400% 300% no-repeat}
+.kh-art-prayer{background-position:33.3333% 0}.kh-art-garden{background-position:66.6667% 0}.kh-art-prophets{background-position:100% 0}.kh-art-companions{background-position:0 50%}.kh-art-wisdom{background-position:33.3333% 50%}.kh-art-night{background-position:66.6667% 50%}.kh-art-duas{background-position:100% 50%}.kh-art-family{background-position:0 100%}.kh-art-craft{background-position:33.3333% 100%}.kh-art-names{background-position:66.6667% 100%}.kh-art-grow{background-position:100% 100%}
+.kh-lesson,.kh-book{position:relative;flex-direction:column;align-items:flex-start;gap:0;overflow:hidden;padding:0}
+.kh-lesson{background:#d7ede4;color:#173a35;border-color:#b6d4c8}
+.kh-lesson:nth-child(2){background:#ffe2ca;color:#533125;border-color:#edc9ac}
+.kh-lesson .kh-art,.kh-book .kh-art{width:100%;height:auto;aspect-ratio:1.55;border-radius:0;position:relative;background-image:none;background-color:transparent;overflow:hidden}
+.kh-lesson .kh-art:before,.kh-book .kh-art:before{content:"";position:absolute;left:0;top:50%;transform:translateY(-50%);width:100%;aspect-ratio:1;background-image:url("podcast/kids/kids-activities.webp");background-position:inherit;background-size:400% 300%}
+.kh-lesson .kh-copy,.kh-book .kh-copy{padding:11px 12px 13px}
+.kh-lesson .kh-copy small{color:#30584f}.kh-lesson:nth-child(2) .kh-copy small{color:#684538}
+.kh-strip{padding:8px 12px 8px 8px;gap:12px}
+.kh-sprout{background:#e8efd3;border-color:#d0ddae;color:#30472b}
+.kh-sprout small{color:#425638}
+.kh-strip:after,.kh-row:after{content:"";width:7px;height:7px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(45deg);margin-left:auto;margin-right:4px;flex:none;opacity:.74}
+.kh-listen{border:1px solid #303d70;border-radius:17px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:8px;color:#fff2d7;min-height:103px;background:linear-gradient(90deg,rgba(17,26,68,.84),rgba(18,28,64,.31) 62%,rgba(18,28,64,.04)),#263660 url("podcast/kids/bedtime-oasis.webp") center 56%/cover no-repeat}
+.kh-listen strong{display:block;font:600 1.41rem/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.02em}
+.kh-listen small{display:block;margin-top:7px;color:#ffedc8}.kh-play-mark{display:grid;place-items:center;padding-left:2px;flex:none;width:36px;height:36px;border-radius:50%;background:#fff2d7;color:#253058;font:600 15px/1 var(--f-body)}
+.kh-book .kh-art{aspect-ratio:1.6}
+.kh-rows{display:grid;gap:6px}
+.kh-row{border-radius:14px;padding:7px 12px 7px 7px}
+.kh-row .kh-art{width:46px;height:46px}
+.kh-parents{border:1px solid var(--line);border-radius:16px;background:var(--surface);color:var(--ink);overflow:hidden}
+.kh-parents>summary{padding:13px 16px;min-height:44px;font:650 .93rem/1.4 var(--f-display);cursor:pointer}
+.kh-parents .kh-rows{padding:0 8px 8px}
+.kh-home button:focus-visible,.kh-home summary:focus-visible{outline:3px solid var(--accent-ink);outline-offset:-3px}
+@media(hover:hover){.kh-choice:hover,.kh-listen:hover{box-shadow:0 3px 11px rgba(20,48,45,.16)}}
+@media(min-width:640px){.kh-home{gap:26px}.kh-lesson,.kh-book{flex-direction:row;align-items:center}.kh-lesson .kh-art,.kh-book .kh-art{width:34%;max-width:118px;aspect-ratio:1}.kh-lesson .kh-copy,.kh-book .kh-copy{padding:12px}.kh-listen{min-height:122px}}
+.kh-back{align-self:flex-start;width:fit-content}.kh-garden{display:block;width:100%;max-height:165px;margin:12px auto;border-radius:14px}.kh-week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));text-align:center;gap:3px}.kh-week>span{border-radius:8px;padding:4px 0;background:var(--surface-2,#f0f4f6)}.kh-week .marked{color:#214c36;background:#dbeecb}.kh-week small{font-size:11px}.kh-week b{font-size:20px}.kh-picks,.kh-actions{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.kh-picks button,.kh-actions button,.kr-panel>button.kr-link{padding:8px 12px;min-height:44px}.kh-picks button{border:1px solid var(--line,#aebdc9);border-radius:12px;font:inherit;background:var(--surface,#fff);color:var(--ink)}.kh-picks button[aria-pressed=true]{background:#d9eddb;color:#1e4e32;border:2px solid #457651}.kr-panel,.kr-note,.kr-link,.kr-row{background:var(--surface,#fff)}
 </style>
 
 <div class="stage">
@@ -9160,7 +9200,8 @@ function deepOpen(qArg){
     /* ?go=delo - журнал сразу на рубрике «Дело по Сунне»: туда ведёт
        кодовое слово ДЕЛО из рилсов, все разборы серии лежат в этой рубрике. */
     /* ?go=igra - сразу игра «Ильм-Крафт» (отдельная страница /igra/) */
-    if(mg && (mg[1] === "kids" || mg[1] === "kidsbedtime")){S.welcomed=1;save();V.kt=mg[1] === "kidsbedtime" ? "bedtime" : "hub";V.tab="home";open("kids",null);return true;}
+    var kidsRoutes = {kids:"hub",kidsbedtime:"bedtime",kidswisdom:"wisdom"};
+    if(mg && Object.prototype.hasOwnProperty.call(kidsRoutes, mg[1])){S.welcomed=1;save();V.kt=kidsRoutes[mg[1]];V.tab="home";open("kids",null);return true;}
     if(mg && mg[1] === "igra"){ S.welcomed = 1; save(); location.replace("igra/"); return true; }
     if(mg && mg[1] === "delo"){
       S.welcomed = 1; save();
@@ -20468,7 +20509,7 @@ var KID_STORIES = [
   "url": "https://quran.com/18/10",
   "p": [
    "Несколько юношей укрылись в пещере. Они верили в Аллаха и попросили у Него милости и доброго исхода для своего дела. Аллах погрузил юношей в сон на много лет. У входа лежала их собака, вытянув лапы.",
-   "Когда юноши проснулись, им показалось, что прошёл день или часть дня. Они передали одному из своих серебряные деньги и отправили за хорошей едой для всех."
+   "Когда юноши проснулись, кто-то из них решил, что прошёл день или часть дня. Они предложили послать одного из своих в город с серебряными монетами, чтобы он выбрал хорошую еду и принёс её товарищам."
   ],
   "lesson": "Друзья вместе обратились к Аллаху и вместе позаботились о еде.",
   "ask": "Для кого юноша должен был принести еду?",
@@ -20476,7 +20517,17 @@ var KID_STORIES = [
   "say": {
    "sura": 18,
    "ayah": 10
-  }
+  },
+  "refs": [
+   {
+    "label": "Коран, 18:10–19",
+    "url": "https://quran.com/18/10-19"
+   },
+   {
+    "label": "Коран, 18:25",
+    "url": "https://quran.com/18/25"
+   }
+  ]
  },
  {
   "id": "maryam",
@@ -20490,7 +20541,13 @@ var KID_STORIES = [
   ],
   "lesson": "Чтобы позаботиться о человеке, иногда достаточно принести воды и сказать доброе слово.",
   "ask": "Какие две вещи у пальмы могли утолить голод и жажду?",
-  "night": true
+  "night": true,
+  "refs": [
+   {
+    "label": "Коран, 19:22–26",
+    "url": "https://quran.com/19/22-26"
+   }
+  ]
  },
  {
   "id": "yusuf",
@@ -20548,7 +20605,7 @@ var KID_STORIES = [
   "id": "camel",
   "t": "Верблюд в саду",
   "ic": "🐪",
-  "src": "Абу Дауд, хадис 2549. Ан-Навави, «Рияд ас-салихин», 967",
+  "src": "Абу Дауд, 2549 (сахих по оценке аль-Альбани). Ан-Навави, «Рияд ас-салихин», 967",
   "url": "https://sunnah.com/abudawud:2549",
   "p": [
    "В саду Пророк Мухаммад, мир ему, увидел верблюда. Когда верблюд увидел его, у животного потекли слёзы. Пророк подошёл, погладил его, и верблюд успокоился.",
@@ -20556,7 +20613,17 @@ var KID_STORIES = [
   ],
   "lesson": "Забота о животном включает еду и отдых.",
   "ask": "Что хозяину верблюда следовало изменить?",
-  "night": true
+  "night": true,
+  "refs": [
+   {
+    "label": "Абу Дауд, 2549 (сахих по оценке аль-Альбани)",
+    "url": "https://sunnah.com/abudawud:2549"
+   },
+   {
+    "label": "«Рияд ас-салихин», 967",
+    "url": "https://sunnah.com/riyadussalihin:967"
+   }
+  ]
  },
  {
   "id": "adam",
@@ -20657,11 +20724,17 @@ var KID_STORIES = [
   "url": "https://quran.com/31/17",
   "p": [
    "Аллах даровал Лукману мудрость. Лукман обращался к сыну с добрыми наставлениями. Он учил его совершать намаз, побуждать к хорошему и терпеливо переносить трудности.",
-   "Один из советов касался самого обыкновенного разговора. Лукман учил сына держаться скромно и понижать голос. Попробуй произнести просьбу спокойно, чтобы человеку рядом было приятно тебя выслушать."
+   "Один из советов касался самого обыкновенного разговора. Лукман учил сына держаться скромно и понижать голос."
   ],
-  "lesson": "Доброе отношение проявляется и в том, каким голосом мы говорим.",
+  "lesson": "Попробуй произнести просьбу спокойно, чтобы человеку рядом было приятно тебя выслушать.",
   "ask": "Как попросить дать тебе слово, если все говорят одновременно?",
-  "night": true
+  "night": true,
+  "refs": [
+   {
+    "label": "Коран, 31:12–19",
+    "url": "https://quran.com/31/12-19"
+   }
+  ]
  },
  {
   "id": "zakariya",
@@ -20749,7 +20822,13 @@ var KID_STORIES = [
    "Когда они увидели сад, то сначала подумали, что сбились с пути. Потом они поняли, что лишились урожая, и признали, что поступили несправедливо. Они обратились к своему Господу."
   ],
   "lesson": "Когда делишь что-то хорошее, вспомни о том, кому может не достаться.",
-  "ask": "Если бы кто-то делил угощение в вашем классе, как помочь ему никого не забыть?"
+  "ask": "Если бы кто-то делил угощение в вашем классе, как помочь ему никого не забыть?",
+  "refs": [
+   {
+    "label": "Коран, 68:17–32",
+    "url": "https://quran.com/68/17-32"
+   }
+  ]
  },
  {
   "id": "dhulqarnayn",
@@ -20762,7 +20841,13 @@ var KID_STORIES = [
    "Люди принесли куски железа. Железо разогрели и залили расплавленной медью. Когда преграда была готова, Зуль-Карнайн назвал её милостью своего Господа."
   ],
   "lesson": "Общее дело получается, когда люди помогают друг другу делом.",
-  "ask": "Дома вы собрались накрыть стол. Какую часть работы ты можешь взять?"
+  "ask": "Дома вы собрались накрыть стол. Какую часть работы ты можешь взять?",
+  "refs": [
+   {
+    "label": "Коран, 18:93–98",
+    "url": "https://quran.com/18/93-98"
+   }
+  ]
  },
  {
   "id": "elephant",
@@ -20775,7 +20860,13 @@ var KID_STORIES = [
    "В суре названы птицы, прилетавшие стаями, и камешки из обожжённой глины. В конце то, что осталось от войска, сравнивается с изъеденными листьями."
   ],
   "lesson": "Читая короткую суру, попробуй вспомнить образы, которые названы в её аятах.",
-  "ask": "Какие два вида животных упомянуты в этой суре?"
+  "ask": "Какие два вида животных упомянуты в этой суре?",
+  "refs": [
+   {
+    "label": "Коран, 105:1–5",
+    "url": "https://quran.com/105/1-5"
+   }
+  ]
  },
  {
   "id": "thawr",
@@ -21005,7 +21096,13 @@ var KID_STORIES = [
   ],
   "lesson": "Замечать чужую нужду помогает память о том, как помощь понадобилась тебе.",
   "ask": "Каким безопасным способом вы со взрослым можете помочь животным в жаркий день?",
-  "night": true
+  "night": true,
+  "refs": [
+   {
+    "label": "Сахих аль-Бухари, хадис 6009",
+    "url": "https://sunnah.com/bukhari:6009"
+   }
+  ]
  },
  {
   "id": "seed",
@@ -21019,7 +21116,13 @@ var KID_STORIES = [
   ],
   "lesson": "Растение может принести добро даже тому, кого ты никогда не увидишь.",
   "ask": "Что у вас дома или во дворе можно посадить вместе со взрослым?",
-  "night": true
+  "night": true,
+  "refs": [
+   {
+    "label": "Сахих аль-Бухари, хадис 2320",
+    "url": "https://sunnah.com/bukhari:2320"
+   }
+  ]
  },
  {
   "id": "kind-word",
@@ -21028,11 +21131,17 @@ var KID_STORIES = [
   "src": "Сахих аль-Бухари, хадис 2989",
   "url": "https://sunnah.com/bukhari:2989",
   "p": [
-   "Можно ли сделать подарок без денег? Пророк Мухаммад, мир ему, говорил о разных видах милостыни. Доброе слово тоже милостыня. Помочь человеку с его ношей и убрать с пути то, что мешает людям, тоже добрые дела.",
-   "Теперь придумай собственный пример. Может быть, кому-то рядом хочется услышать благодарность? Скажи её так, чтобы человек понял, за какое именно дело ты благодарен."
+   "Можно ли сделать подарок без денег? Пророк Мухаммад, мир ему, говорил о разных видах милостыни. Сказать доброе слово, помочь человеку поднять поклажу на верховое животное или убрать с дороги то, что может навредить прохожим, тоже считается милостыней.",
+   "Иногда рядом с нами есть человек, который помог и ещё не услышал слов благодарности. Давай представим такую встречу."
   ],
   "lesson": "Для доброго слова не нужно ждать особого дня.",
-  "ask": "За что ты сегодня мог бы поблагодарить кого-то дома?"
+  "ask": "За что ты сегодня мог бы поблагодарить кого-то дома?",
+  "refs": [
+   {
+    "label": "Сахих аль-Бухари, хадис 2989",
+    "url": "https://sunnah.com/bukhari:2989"
+   }
+  ]
  }
 ];
 var KIDS_STORY_GROUPS = {"prophets":["nuh","ibrahim","musa","ant","yunus","yusuf","kaaba","adam","fire","hudhud","springs","zakariya","dawud","ayyub","madyan","harun","grain"],"companions":["thawr","asma","umar-meal","anas-salam","talha-garden","aisha-neighbours","bilal"],"wisdom":["cave","maryam","camel","luqman","garden","dhulqarnayn","elephant","thirsty-dog","seed","kind-word"]};
@@ -21305,28 +21414,29 @@ document.addEventListener("play", function(event){
 /* Семейная библиотека RIZQ. Группы используют прежние идентификаторы историй. */
 var KIDS_GROUP_LABELS={prophets:"Истории пророков",companions:"Истории сподвижников",wisdom:"Мудрость на каждый день",night:"Почитаем перед сном",duas:"Мои первые дуа",names:"Имена",prayer:"Намаз с нуля",bedtime:"Подкасты перед сном",garden:"Сад добрых привычек",family:"Семейная минутка"};
 function kidsDirectory(){
-  function card(action,icon,title,desc,color){
-    return '<button class="kh-tile kh-'+color+'" '+action+'><span class="kh-icon" aria-hidden="true">'+icon+'</span><strong>'+title+'</strong><small>'+desc+'</small></button>';
+  function card(action, title, desc, art, extra){
+    return '<button type="button" class="kh-choice '+(extra||'')+'" '+action+'>'+
+      '<span class="kh-art kh-art-'+art+'" aria-hidden="true"></span><span class="kh-copy"><strong>'+esc(title)+'</strong><small>'+esc(desc)+'</small></span></button>';
   }
-  function tile(k,ic,desc,color){return card('data-kidtab="'+k+'"',ic,KIDS_GROUP_LABELS[k],desc,color);}
-  return '<div class="stack kr kh"><section class="kh-intro">'+kidsBook()+'<div><h2>Детский раздел</h2><p>Что будем делать сегодня?</p></div></section><div class="kh-grid">'+
-    card('data-open="kidsread"','<b lang="ar">ب</b>','Учимся читать Коран','От первой буквы до аята','blue')+
-    tile("prayer","▥","Движения в картинках и рассказы о намазе","mint")+
-    tile("garden","✿","Выбери одно маленькое дело на сегодня","leaf")+
-    tile("bedtime","☾","Короткие истории, чтобы послушать вместе","night")+
-    '</div><h3>Давай почитаем</h3><div class="kh-grid">'+
-    tile("prophets","✧","Рассказы по аятам Корана","sand")+
-    tile("companions","❖","Люди рядом с Пророком, мир ему","lav")+
-    tile("wisdom","❦","Доброта, помощь и благодарность","mint")+
-    tile("night","☽","История и вопрос для разговора","night")+
-    '</div><h3>Ещё для тебя</h3><div class="kh-grid">'+
-    tile("duas","✦","Дома, за столом и перед сном","sand")+
-    tile("family","☀","Обсудите одну ситуацию всей семьёй","lav")+
-    card('data-igra="1"','▦','Ильм-Крафт','Отправиться в игру','blue')+
-    '</div><details class="kr-note"><summary>Для родителей</summary><div class="kh-grid">'+
-    tile("names","☆","Значения и избранное","mint")+
-    card('data-open="rzv"','❁','Развитие ребёнка','Занятия по возрасту','sand')+
-    '</div></details></div>';
+  function tab(id, desc, art, extra){return card('data-kidtab="'+id+'"',KIDS_GROUP_LABELS[id],desc,art,extra);}
+  var study='<section class="kh-group"><h3>Учимся вместе</h3><div class="kh-pair">'+
+    card('data-open="kidsread"','Учимся читать Коран','От первой буквы до аята','read','kh-lesson')+
+    tab('prayer','Движения намаза в картинках','prayer','kh-lesson')+'</div>'+
+    tab('garden','Выбери доброе дело на сегодня','garden','kh-strip kh-sprout')+'</section>';
+  var listen='<button type="button" class="kh-listen" data-kidtab="bedtime"><span><strong>Подкасты<br>перед сном</strong><small>Голос Заиры Джаватхановой</small></span><span class="kh-play-mark" aria-hidden="true">▶</span></button>';
+  var library='<section class="kh-group"><h3>Читаем и слушаем</h3>'+listen+'<div class="kh-pair">'+
+    tab('prophets','Рассказы по аятам Корана','prophets','kh-book')+
+    tab('companions','О тех, кто был рядом с Пророком','companions','kh-book')+'</div><div class="kh-rows">'+
+    tab('wisdom','О заботе, смелости и добром слове','wisdom','kh-row')+
+    tab('night','Рассказ и вопрос перед сном','night','kh-row')+'</div></section>';
+  var family='<section class="kh-group"><h3>Ещё для тебя</h3><div class="kh-rows">'+
+    tab('duas','Слова на каждый день','duas','kh-row')+
+    tab('family','Вопрос для разговора всей семьёй','family','kh-row')+
+    card('data-igra="1"','Ильм-Крафт','Отправиться в игру','craft','kh-row')+'</div></section>';
+  return '<div class="kh-home"><header class="kh-welcome"><h2>Что откроем<br>сегодня?</h2></header>'+study+library+family+
+    '<details class="kh-parents"><summary>Для родителей</summary><div class="kh-rows">'+
+    tab('names','Значения имён и избранное','names','kh-row')+
+    card('data-open="rzv"','Развитие ребёнка','Занятия по возрасту','grow','kh-row')+'</div></details></div>';
 }
 function kidsToMenu(){return '<button class="btn sec sm kh-back" data-kidtab="hub">‹ В детский раздел</button>';}
 function viewKids(){
